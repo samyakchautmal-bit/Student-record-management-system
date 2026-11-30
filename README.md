@@ -189,3 +189,24 @@ and save them permanently.
 
 ## Author
 Python Student Project
+
+
+##Flowchart
+
+### 1. Main Program Flowchart
+![Main Flowchart](flowcharts/main-flowchart.png)
+
+### 2. Add Student Flowchart
+![Add Student](flowcharts/add-student.png)
+
+### 3. Search Student Flowchart
+![Search Student](flowcharts/search-student.png)
+
+### 4. Update Student Flowchart
+![Update Student](flowcharts/update-student.png)
+
+### 5. Delete Student Flowchart
+![Delete Student](flowcharts/delete-student.png)
+
+### 6. Grade Calculation Flowchart
+![Grade Calculation](flowcharts/grade-calculation.png)
